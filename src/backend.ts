@@ -1,9 +1,9 @@
-import type { Schema } from './config';
-import config from 'xxscreeps/config';
+import type { Schema } from './config.js';
+import config from 'xxscreeps/config/index.js';
 import os from 'os';
 import JSZip from 'jszip';
-import * as User from 'xxscreeps/engine/db/user';
-import { hooks } from 'xxscreeps/backend';
+import * as User from 'xxscreeps/engine/db/user/index.js';
+import { hooks } from 'xxscreeps/backend/index.js';
 import { promises as fs } from 'fs';
 import { fileURLToPath, pathToFileURL } from 'url';
 import { Transform } from 'stream';
