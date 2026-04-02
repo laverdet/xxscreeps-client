@@ -1,12 +1,21 @@
 {
-	"extends": "xxscreeps/tsconfig.base",
 	"compilerOptions": {
-		"baseUrl": "src",
 		"outDir": "dist",
 		"rootDir": "src",
+		"declaration": true,
+		"sourceMap": true,
+		"allowSyntheticDefaultImports": true,
+		"module": "nodenext",
+		"moduleResolution": "nodenext",
+		"target": "esnext",
+		"lib": ["esnext", "dom"],
+		"noEmitOnError": false,
+		"skipLibCheck": true,
+		"strict": true,
+		"isolatedModules": true,
 		"paths": {
-			"xxscreeps/*": [ "../../node_modules/xxscreeps/src/*" ],
-		},
+			"xxscreeps/*": ["../../../dist/types/*"]
+		}
 	},
-	"include": [ "src", "src/**.json" ],
+	"include": ["src"]
 }

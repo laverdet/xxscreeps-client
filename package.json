@@ -18,6 +18,6 @@
   "devDependencies": {
     "@laverdet/eslint-config": "github:laverdet/eslint-config#a12fa0a782425b584992fc937eb0db43642b560a",
     "@types/jszip": "^3.4.1",
-    "typescript": "4.3.2"
+    "typescript": "^5.9.3"
   }
 }
