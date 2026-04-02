@@ -160,7 +160,7 @@ if (data) {
 			context.set('Last-Modified', `${new Date(lastModified)}`);
 
 			// Don't send any auth tokens for these requests
-			context.state.token = false;
+			(context.state as any).token = false;
 		});
 	});
 }
